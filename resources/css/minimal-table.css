@@ -1,0 +1,92 @@
+/* ==================  ESTILOS GENERALES PARA TODAS LAS TABLAS, NORMAL  ================== */
+
+html {
+  font-family: sans-serif;
+}
+
+table {
+  border-collapse: collapse;
+  border: 2px solid rgb(200,200,200);
+  letter-spacing: 1px;
+  font-size: 0.8rem;
+}
+
+td, th {
+  border: 1px solid rgb(190,190,190);
+  padding: 10px 20px;
+}
+
+th {
+  background-color: rgb(235,235,235);
+}
+
+td {
+  text-align: center;
+}
+
+tr:nth-child(even) td {
+  background-color: rgb(250,250,250);
+}
+tr:nth-child(odd) td {
+  background-color: rgb(245,245,245);
+}
+
+caption {
+  padding: 10px;
+}
+
+/* ==================  SOLO PARA LA TABLA DE HORARIO COLORIDA VS1ASIR  ================== */
+
+/* Encabezado VS1ASIR y colores de días */
+table.horario caption {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #239797;
+  text-align: center;
+  padding: 10px;
+}
+
+/* Encabezados solo para VS1ASIR días */
+table.horario th {
+  font-size: 1.1rem;
+  color: #239797;
+  background: #b7e3c4 !important;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Clase especial para celda nombre: usar para /-/ si quieres */
+table.horario th:first-child {
+  background: #d2e6ee !important;
+}
+
+table.horario td {
+  border: 1px solid #239797;
+}
+table.horario {
+  border: 2px solid #239797;
+  margin: auto;
+  width: 800px;
+}
+
+/* Colores y estilos SOLO para asignaturas en VS1ASIR */
+table.horario td.iso     { background: #f79733 !important; color: #fff !important; font-weight: bold; }
+table.horario td.lmsg    { background: #b49ad7 !important; color: #fff !important; font-weight: bold; }
+table.horario td.gbd     { background: #fffcbf !important; color: #323232 !important; font-weight: bold; }
+table.horario td.ingles  { background: #77e295 !important; color: #323232 !important; font-weight: bold; }
+table.horario td.ipe     { background: #2182c5 !important; color: #fff !important; font-weight: bold; }
+table.horario td.fh      { background: #9ec9e3 !important; color: #323232 !important; font-weight: bold; }
+table.horario td.dasp    { background: #c3bfae !important; color: #323232 !important; font-weight: bold; }
+table.horario td.par     { background: #eb8787 !important; color: #fff !important; font-weight: bold; }
+table.horario td.sasp    { background: #81499b !important; color: #fff !important; font-weight: bold; }
+table.horario td.pima    { background: #6cd1c9 !important; color: #323232 !important; font-weight: bold; }
+table.horario td.recreo  { background: #d6f5fc !important; color: #239797 !important; font-weight: bold; }
+
+/* Filas alternas SIN clase personalizada solo para VS1ASIR */
+table.horario tr:nth-child(even) td:not([class]) {
+  background-color: rgb(250,250,250);
+}
+
+table.horario tr:nth-child(odd) td:not([class]) {
+  background-color: rgb(245,245,245);
+}

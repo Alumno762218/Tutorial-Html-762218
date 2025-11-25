@@ -1,0 +1,305 @@
+html {
+  font-family: 'Lucida Sans';
+}
+body {
+  margin: 0;
+  padding: 0;
+}
+.container {
+  max-width: 1024px;
+  width: 100%;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+footer {
+  text-align: center;
+  background-color: #013A5B;
+  color: rgb(242, 241, 253);
+  max-width: 1024px;
+  width: 100%;
+  margin: 0 auto;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  font-size: 0.9em;
+  position: relative;
+  box-sizing: border-box;
+}
+.advertencia {
+    background: #f8d9e2;
+    border-left: 5px solid #e83e64;
+    padding: 16px 18px;
+    color: #212121;
+    border-radius: 8px;
+    margin: 12px 0;
+    font-size: 1.05em;
+}
+.advertencia ol {
+    margin-left: 24px;
+    margin-bottom: 14px;
+}
+.fondodinosaurio{
+  background-image: url(../img/dino.jpg);
+}
+.fondodinosaurio2{
+  background-image:url(../img/dino.jpg);
+  background-repeat: no-repeat;
+  background-size:contain;
+  height: 200px;
+}
+.flecha-entre {
+  display: block;
+  margin: 16px auto 0 auto;
+  width: 40px;
+  height: 40px;
+}
+.flecha-entre img {
+  width: 40px;
+  height: 40px;
+  display: block;
+  margin: 0 auto;
+}
+.flecha {
+    width: 32px;
+    vertical-align: middle;
+    margin-bottom: 12px;
+    margin-right: 8px;
+    display: inline-block;
+}
+.imagen-final {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  margin: 20px auto 0 auto;
+}
+h1.centrar {
+    color: #4976aa;
+    font-size: normal;
+    margin-top: -10px;     
+    margin-bottom: 10px;
+    text-align: center;
+    padding: 0;            
+}
+.content-index {
+    padding-top: 0;         
+}
+h1 {
+  color: #4976aa;
+  font-size: normal;
+  margin-top: 15px;
+  text-align: left;
+}
+h2 {
+  color: #4976aa;
+  font-size: normal;
+  margin-top: 15px;
+  text-align: left;
+}
+h3.izquierda {
+  color: #4976aa;
+  font-size: 1.3em;
+  margin-top: 15px;
+  text-align: left;
+}
+h3 {
+  color: #4976aa;
+  font-size: 1.3em;
+  margin-top: 15px;
+  text-align: left;
+}
+h7 {
+  color: #4976aa;
+  font-size: 0,85em;
+  margin-top: 15px;
+  text-align: left;
+}
+h4 {
+  color: #ffffff;
+  font-size: normal;
+  margin-top: 15px;
+  text-align: center;
+}
+h5 {
+  color: #d20505;
+  font-size: 1.3em;
+  margin-top: 15px;
+  text-align: left;
+}
+h6 {
+  color: #7807ac;
+  font-size: 1em;
+  margin-top: 15px;
+  text-align: left;
+}
+.footer {
+  width: 100%;
+  background: #074261;
+  color: #fff;
+  text-align: center;
+  padding: 28px 0;
+  font-size: 1.2em;
+  font-family: Arial, sans-serif;
+  position: relative; 
+  left: 0;
+  bottom: 0;
+}
+
+p {
+  margin-top: 15px;
+  margin-bottom: 20px;
+}
+.contenedor {
+  max-width: 800px;
+  width: 100%;
+  background-color: rgb(242, 241, 253);
+}
+
+.rojo {
+  color: red;
+}
+.azul{
+  color:rgb(3, 62, 172)
+}
+.espacio {
+  padding-left: 30px;
+}
+
+header {
+  background-image: url(../img/html5.png);
+  height: 200px;
+}
+
+main {
+  background-color: rgb(242, 241, 253);
+  display: flex;
+}
+nav {
+  flex: 0 0 200px;
+}
+.content {
+  flex: 1;
+  padding: 20px;
+}
+.content-index {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-content: center;
+}
+
+ul.menu,
+li.menuitem {
+  padding: 0;
+  margin: 0;
+}
+
+li.menuitem {
+  list-style-type: none;
+  background-color: aliceblue;
+  padding: 10px;
+  text-align: center;
+  border: 1px solid rgb(139, 25, 25);
+  font-size: 18px;
+}
+li.menuitem a {
+  color: rgba(2, 2, 97, 0.753);
+}
+li.menuitem:hover {
+  background-color: rgba(2, 2, 97, 0.753);
+  color: aliceblue;
+}
+li.menuitem:hover a {
+  color: aliceblue;
+}
+
+/* Añadidos desde estilo.css */
+a {
+  text-decoration: none;
+}
+a.especial {
+  color: red;
+  font-size: 1.25em;
+}
+a.especial:hover {
+  text-decoration: underline;
+}
+.img-derecha {
+  float: right;
+  height: 40px;
+  margin: 8px 0 8px 16px; 
+}
+.img-derecha {
+  display: block;
+  margin-left: auto;
+  margin-right: 0;
+  height: 40px;
+}
+
+.centrar {
+  text-align: center;
+}
+
+.azulcobalto {
+  color: cornflowerblue;
+}
+.etiqueta {
+  color: red;
+}
+.etiquetatitulo {
+  color: rgb(3, 62, 172);
+}
+.flecha-derecha {
+  position: absolute;
+  right: 20px;
+  bottom: 0;
+  display: inline-block;
+}
+.flecha-derecha img {
+  width: 40px;
+  height: 40px;
+}
+.icono-pequeño {
+  height: 1em;
+  vertical-align: middle;
+}
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  min-height: 100vh;
+  padding-bottom: 50px;
+}
+footer {
+  background-color: #013A5B;
+  color: rgb(242, 241, 253);
+  text-align: center;
+  font-size: 0.9em;
+  height: 100px;       
+  display: flex;
+  align-items: center;  
+  justify-content: center;
+  margin: 0;
+  width: 100%;
+}
+
+.content-index form label {
+    display: flex;
+    align-items: right;
+    justify-content: flex-start;
+}
+
+.content-index form label img.flecha {
+    margin-left: 8px;
+}
+
+.content-index form label input,
+.content-index form label textarea,
+.content-index form label select {
+    margin-left: 10px;
+    flex-grow: 1;
+}
+
